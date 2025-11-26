@@ -1,0 +1,67 @@
+# WordPress Media Optimizer - .gitignore
+
+# Directory con file utente (da non tracciare)
+uploads/**/*
+!uploads/.gitkeep
+!uploads/README.md
+
+database/**/*
+!database/.gitkeep
+!database/README.md
+
+# File di log generati
+*.log
+*.txt
+*_log.txt
+optimization_log.txt
+compression_*.txt
+db_*.txt
+*_cleaning_log.txt
+
+# CSV generati
+*.csv
+large_files_catalog.csv
+
+# Backup
+backup_*/
+*.backup
+*.bak
+db_backup_*.sql
+
+# File temporanei
+*.tmp
+*.temp
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Thumbnails
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# Output compilati
+*.exe
+*.out
+*.app
